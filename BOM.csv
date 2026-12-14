@@ -2,4 +2,5 @@ Item,Qty,Supplier,Cost/item,Total Cost,link
 pcb+assembly,1,JLCPCB,$42.00,$42.00,https://files.catbox.moe/q18a6z.png
 33Ω 75V Thick Film Resistor,5,JLCPCB,$0.01,$0.05,https://jlcpcb.com/partdetail/23867-UNI_ROYAL0603WAF330JT5E/C23140
 4.7uF ceramic capacitator,5,Samsung Electro-Mechanics,$0.01,$0.05,https://jlcpcb.com/partdetail/C1705
+10kΩ resistor,5,UNI-ROYAL(Uniroyal Elec),$0.01,$0.05,https://jlcpcb.com/partdetail/16079-UNI_ROYAL0603WAJ0103T5E/C15401
 Estimated total shipping,1,,,$0.00,
